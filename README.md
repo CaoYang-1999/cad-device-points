@@ -1,6 +1,6 @@
 # CAD Device Points
 
-![版本](https://img.shields.io/badge/version-1.1.1-2563eb) ![验证环境](https://img.shields.io/badge/AutoCAD-2025-b91c1c) ![平台](https://img.shields.io/badge/Windows-AutoLISP-087859)
+![版本](https://img.shields.io/badge/version-1.1.1-2563eb) ![验证环境](https://img.shields.io/badge/AutoCAD-2025-b91c1c) ![平台](https://img.shields.io/badge/Windows-AutoLISP-087859) [![许可证 MIT](https://img.shields.io/badge/License-MIT-2563eb)](LICENSE)
 
 **在 AutoCAD 里，把设备点表上的编号绑定到图纸中的实际位置。** 适用于监控、门禁、报警等弱电系统。批量匹配编号与图块后，只需重点检查重号、漏号、错绑和距离不明确的点位。
 
@@ -382,4 +382,6 @@ python tests/test_wizard.py
 - **数据安全**　建议保留原始图纸与点表备份。工作副本可能记录来源路径和设备信息，公开分享前请脱敏。
 - **使用范围**　自动匹配用于辅助整理，不能替代现场确认和交付审核。请复核点表版本、编号、数量、位置、单位及遗漏项。
 - **项目关系**　本项目为独立开发的辅助工具，与 Autodesk 无官方隶属关系。相关产品名称和商标归各自权利人所有。
-- **许可状态**　当前版本未附开源许可证。如需再发布或集成到其他产品，请先与维护者确认授权范围。
+- **开源许可**　本项目采用 [MIT 许可证](LICENSE)。允许使用、修改、分发及商业使用。分发软件副本或其重要部分时，请保留版权声明和许可声明。软件按现状提供，完整条款见 [LICENSE](LICENSE)。
+
+Copyright © 2026 [CaoYang-1999](https://github.com/CaoYang-1999)
