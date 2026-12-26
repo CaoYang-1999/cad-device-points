@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.dwg
+*.dxf
+*.bak
+*.csv
+*.log
+*.max
+*.cdp
+*.scr
